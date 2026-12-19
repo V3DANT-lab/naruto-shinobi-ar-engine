@@ -1,0 +1,1 @@
+"""Naruto technique effects."""

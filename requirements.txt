@@ -1,0 +1,5 @@
+opencv-python>=4.6,<5.0
+numpy>=1.24,<3.0
+mediapipe>=0.10.0,<0.11.0
+# Optional interface rendering (not required by the core engine):
+# pygame>=2.0
